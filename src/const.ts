@@ -37,7 +37,7 @@ export const TOGGLE_ICON = { dark: TOGGLE_ICON_DARK, light: TOGGLE_ICON_LIGHT };
 
 export const DEFAULT_FETCH_INTERVAL = UPDATE_INTERVAL.NEVER;
 export const DEFAULT_FETCH_URL =
-  "https://cdn.jsdelivr.net/gh/CrackedPoly/ccf-what@latest/src/resource/CCF_Ranking_2022.json";
+  "https://cdn.jsdelivr.net/gh/CrackedPoly/ccf-what@latest/src/resource/CCF_Ranking_2026.json";
 
 export const parseInterval = (interval: string) => {
   switch (interval) {
