@@ -183,7 +183,7 @@
       "id": 12
     },
     {
-      "abbr": "",
+      "abbr": "Parallel Computing",
       "name": "Parallel Computing",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -192,7 +192,7 @@
       "id": 13
     },
     {
-      "abbr": "",
+      "abbr": "Performance Evaluation: An International Journal",
       "name": "Performance Evaluation: An International Journal",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -219,7 +219,7 @@
       "id": 16
     },
     {
-      "abbr": "",
+      "abbr": "Concurrency and Computation: Practice and Experience",
       "name": "Concurrency and Computation: Practice and Experience",
       "publisher": "Wiley",
       "type": "Journal",
@@ -1002,7 +1002,7 @@
       "id": 103
     },
     {
-      "abbr": "",
+      "abbr": "Ad Hoc Networks",
       "name": "Ad Hoc Networks",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -1029,7 +1029,7 @@
       "id": 106
     },
     {
-      "abbr": "",
+      "abbr": "IET Communications",
       "name": "IET Communications",
       "publisher": "IET",
       "type": "Journal",
@@ -1056,7 +1056,7 @@
       "id": 109
     },
     {
-      "abbr": "",
+      "abbr": "Networks",
       "name": "Networks",
       "publisher": "Wiley",
       "type": "Journal",
@@ -1083,7 +1083,7 @@
       "id": 112
     },
     {
-      "abbr": "",
+      "abbr": "Wireless Networks",
       "name": "Wireless Networks",
       "publisher": "Springer",
       "type": "Journal",
@@ -1434,7 +1434,7 @@
       "id": 151
     },
     {
-      "abbr": "",
+      "abbr": "Journal of Cryptology",
       "name": "Journal of Cryptology",
       "publisher": "Springer",
       "type": "Journal",
@@ -1452,7 +1452,7 @@
       "id": 153
     },
     {
-      "abbr": "",
+      "abbr": "Computers & Security",
       "name": "Computers & Security",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -1461,7 +1461,7 @@
       "id": 154
     },
     {
-      "abbr": "",
+      "abbr": "Designs, Codes and Cryptography",
       "name": "Designs, Codes and Cryptography",
       "publisher": "Springer",
       "type": "Journal",
@@ -1497,7 +1497,7 @@
       "id": 158
     },
     {
-      "abbr": "",
+      "abbr": "EURASIP Journal on Information Security",
       "name": "EURASIP Journal on Information Security",
       "publisher": "Springer",
       "type": "Journal",
@@ -1506,7 +1506,7 @@
       "id": 159
     },
     {
-      "abbr": "",
+      "abbr": "IET Information Security",
       "name": "IET Information Security",
       "publisher": "IET",
       "type": "Journal",
@@ -2064,7 +2064,7 @@
       "id": 221
     },
     {
-      "abbr": "",
+      "abbr": "Journal of Software: Evolution and Process",
       "name": "Journal of Software: Evolution and Process",
       "publisher": "Wiley",
       "type": "Journal",
@@ -2811,7 +2811,7 @@
       "id": 304
     },
     {
-      "abbr": "",
+      "abbr": "GeoInformatica",
       "name": "GeoInformatica",
       "publisher": "Springer",
       "type": "Journal",
@@ -2829,7 +2829,7 @@
       "id": 306
     },
     {
-      "abbr": "",
+      "abbr": "Information Sciences",
       "name": "Information Sciences",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -2910,7 +2910,7 @@
       "id": 315
     },
     {
-      "abbr": "",
+      "abbr": "Discover Computing",
       "name": "Discover Computing",
       "publisher": "Springer",
       "type": "Journal",
@@ -3540,7 +3540,7 @@
       "id": 385
     },
     {
-      "abbr": "",
+      "abbr": "Theory of Computing Systems",
       "name": "Theory of Computing Systems",
       "publisher": "Springer",
       "type": "Journal",
@@ -4404,7 +4404,7 @@
       "id": 481
     },
     {
-      "abbr": "",
+      "abbr": "Computational Linguistics",
       "name": "Computational Linguistics",
       "publisher": "MIT Press",
       "type": "Journal",
@@ -4431,7 +4431,7 @@
       "id": 484
     },
     {
-      "abbr": "",
+      "abbr": "Evolutionary Computation",
       "name": "Evolutionary Computation",
       "publisher": "MIT Press",
       "type": "Journal",
@@ -4458,7 +4458,7 @@
       "id": 487
     },
     {
-      "abbr": "",
+      "abbr": "IEEE Transactions on Cybernetics",
       "name": "IEEE Transactions on Cybernetics",
       "publisher": "IEEE",
       "type": "Journal",
@@ -4512,7 +4512,7 @@
       "id": 493
     },
     {
-      "abbr": "",
+      "abbr": "Journal of Automated Reasoning",
       "name": "Journal of Automated Reasoning",
       "publisher": "Springer",
       "type": "Journal",
@@ -4530,7 +4530,7 @@
       "id": 495
     },
     {
-      "abbr": "",
+      "abbr": "Machine Learning",
       "name": "Machine Learning",
       "publisher": "Springer",
       "type": "Journal",
@@ -4539,7 +4539,7 @@
       "id": 496
     },
     {
-      "abbr": "",
+      "abbr": "Neural Computation",
       "name": "Neural Computation",
       "publisher": "MIT Press",
       "type": "Journal",
@@ -4548,7 +4548,7 @@
       "id": 497
     },
     {
-      "abbr": "",
+      "abbr": "Neural Networks",
       "name": "Neural Networks",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -4584,7 +4584,7 @@
       "id": 501
     },
     {
-      "abbr": "",
+      "abbr": "Applied Intelligence",
       "name": "Applied Intelligence",
       "publisher": "Springer",
       "type": "Journal",
@@ -4602,7 +4602,7 @@
       "id": 503
     },
     {
-      "abbr": "",
+      "abbr": "Artificial Life",
       "name": "Artificial Life",
       "publisher": "MIT Press",
       "type": "Journal",
@@ -4611,7 +4611,7 @@
       "id": 504
     },
     {
-      "abbr": "",
+      "abbr": "Computational Intelligence",
       "name": "Computational Intelligence",
       "publisher": "Wiley",
       "type": "Journal",
@@ -4620,7 +4620,7 @@
       "id": 505
     },
     {
-      "abbr": "",
+      "abbr": "Computer Speech & Language",
       "name": "Computer Speech & Language",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -4629,7 +4629,7 @@
       "id": 506
     },
     {
-      "abbr": "",
+      "abbr": "Connection Science",
       "name": "Connection Science",
       "publisher": "Taylor & Francis",
       "type": "Journal",
@@ -4656,7 +4656,7 @@
       "id": 509
     },
     {
-      "abbr": "",
+      "abbr": "Expert Systems",
       "name": "Expert Systems",
       "publisher": "Blackwell/Wiley",
       "type": "Journal",
@@ -4674,7 +4674,7 @@
       "id": 511
     },
     {
-      "abbr": "",
+      "abbr": "Fuzzy Sets and Systems",
       "name": "Fuzzy Sets and Systems",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -4701,7 +4701,7 @@
       "id": 514
     },
     {
-      "abbr": "",
+      "abbr": "IET Signal Processing",
       "name": "IET Signal Processing",
       "publisher": "IET",
       "type": "Journal",
@@ -4800,7 +4800,7 @@
       "id": 525
     },
     {
-      "abbr": "",
+      "abbr": "Machine Translation",
       "name": "Machine Translation",
       "publisher": "Springer",
       "type": "Journal",
@@ -4809,7 +4809,7 @@
       "id": 526
     },
     {
-      "abbr": "",
+      "abbr": "Machine Vision and Applications",
       "name": "Machine Vision and Applications",
       "publisher": "Springer",
       "type": "Journal",
@@ -4818,7 +4818,7 @@
       "id": 527
     },
     {
-      "abbr": "",
+      "abbr": "Natural Computing",
       "name": "Natural Computing",
       "publisher": "Springer",
       "type": "Journal",
@@ -4854,7 +4854,7 @@
       "id": 531
     },
     {
-      "abbr": "",
+      "abbr": "Neurocomputing",
       "name": "Neurocomputing",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -4881,7 +4881,7 @@
       "id": 534
     },
     {
-      "abbr": "",
+      "abbr": "Soft Computing",
       "name": "Soft Computing",
       "publisher": "Springer",
       "type": "Journal",
@@ -5349,7 +5349,7 @@
       "id": 586
     },
     {
-      "abbr": "",
+      "abbr": "IEEE Transactions on Human-Machine Systems",
       "name": "IEEE Transactions on Human-Machine Systems",
       "publisher": "IEEE",
       "type": "Journal",
@@ -5592,7 +5592,7 @@
       "id": 613
     },
     {
-      "abbr": "",
+      "abbr": "IEEE World Haptics Conference",
       "name": "IEEE World Haptics Conference",
       "publisher": "IEEE",
       "type": "Conference",
@@ -5718,7 +5718,7 @@
       "id": 627
     },
     {
-      "abbr": "",
+      "abbr": "Briefings in Bioinformatics",
       "name": "Briefings in Bioinformatics",
       "publisher": "Oxford University Press",
       "type": "Journal",
@@ -5808,7 +5808,7 @@
       "id": 637
     },
     {
-      "abbr": "",
+      "abbr": "PLOS Computational Biology",
       "name": "PLOS Computational Biology",
       "publisher": "Public Library of Science",
       "type": "Journal",
@@ -5817,7 +5817,7 @@
       "id": 638
     },
     {
-      "abbr": "",
+      "abbr": "The Computer Journal",
       "name": "The Computer Journal",
       "publisher": "Oxford University Press",
       "type": "Journal",
@@ -5853,7 +5853,7 @@
       "id": 642
     },
     {
-      "abbr": "",
+      "abbr": "BMC Bioinformatics",
       "name": "BMC Bioinformatics",
       "publisher": "BioMed Central",
       "type": "Journal",
@@ -5862,7 +5862,7 @@
       "id": 643
     },
     {
-      "abbr": "",
+      "abbr": "Cybernetics and Systems",
       "name": "Cybernetics and Systems",
       "publisher": "Taylor & Francis",
       "type": "Journal",
@@ -5871,7 +5871,7 @@
       "id": 644
     },
     {
-      "abbr": "",
+      "abbr": "IEEE Geoscience and Remote Sensing Letters",
       "name": "IEEE Geoscience and Remote Sensing Letters",
       "publisher": "IEEE",
       "type": "Journal",
@@ -5898,7 +5898,7 @@
       "id": 647
     },
     {
-      "abbr": "",
+      "abbr": "IET Intelligent Transport Systems",
       "name": "IET Intelligent Transport Systems",
       "publisher": "IET",
       "type": "Journal",
@@ -5916,7 +5916,7 @@
       "id": 649
     },
     {
-      "abbr": "",
+      "abbr": "Medical Image Analysis",
       "name": "Medical Image Analysis",
       "publisher": "Elsevier",
       "type": "Journal",
@@ -5970,7 +5970,7 @@
       "id": 655
     },
     {
-      "abbr": "",
+      "abbr": "IEEE Transactions on Reliability",
       "name": "IEEE Transactions on Reliability",
       "publisher": "IEEE",
       "type": "Journal",
